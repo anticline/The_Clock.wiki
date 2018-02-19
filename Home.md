@@ -1,5 +1,5 @@
 Welcome to the The_Clock wiki!
 
 
-![](https://anticline.spdns.org/s/Ao4jxMjHEHoXiRW)
+![first prototype behind focusing screen](https://anticline.spdns.org/s/YWz2ZkcPM4N8g9w)
 
